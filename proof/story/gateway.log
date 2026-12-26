@@ -1,0 +1,16 @@
+======== Running on https://0.0.0.0:8443 ========
+(Press CTRL+C to quit)
+{"t": "2026-12-25T09:37:57Z", "event": "heard", "audio_ms": 2360, "words": 8, "ms": 869, "heard": "Tell me a story about a little fox."}
+{"t": "2026-12-25T09:38:17Z", "event": "act", "calls": ["story_tell"], "ms": 20742}
+{"t": "2026-12-25T09:38:18Z", "event": "acted", "ok": [true]}
+{"t": "2026-12-25T09:38:18Z", "event": "answer", "mood": "happy", "replaced": null, "ms": 15, "say": "Get cosy! Your story starts in a moment."}
+{"t": "2026-12-25T09:38:19Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 40}
+{"t": "2026-12-25T09:38:25Z", "event": "story", "provider": "kokoro", "topic": "a little fox"}
+{"t": "2026-12-25T09:39:28Z", "event": "story_ready", "words": 203, "built_in": false, "ms": 62187, "story": ["Once upon a time, there was a little fox named Fluffy. Fluffy had a very small problem. Every night, Fluffy used to hide under his toy tree. But the big, mean dog in the park would bark and chase him away.", "One night, Fluffy heard the dog barking, but he didn't run away. Instead, Fluffy asked, \"Can you be a friend? Can you hear me?\"", "The dog stopped barking and looked at Fluffy. He saw how small Fluffy was, and how scared he looked. The dog nodded and said, \"Okay, Fluffy, I won't bark at you.\"", "From that day on, the dog would come to Fluffy's tree and just sit. The dog didn't bark anymore. They both learned to be friends.", "The next night, Fluffy came out to his tree, and the dog was already waiting. They played and had fun together. Fluffy told the dog stories, and the dog told Fluffy silly jokes.", "They stayed friends. Fluffy didn't need to hide anymore. The fox felt safe and happy. After their fun evening, they went to bed, and Fluffy went to sleep, dreaming of all the fun he could have with his new friend.", "Everyone was safe, and they all went to sleep."]}
+{"t": "2026-12-25T09:39:34Z", "event": "voice", "use": "story", "provider": "kokoro", "chars": 205}
+{"t": "2026-12-25T09:39:38Z", "event": "voice", "use": "story", "provider": "kokoro", "chars": 127}
+{"t": "2026-12-25T09:39:43Z", "event": "voice", "use": "story", "provider": "kokoro", "chars": 162}
+{"t": "2026-12-25T09:39:47Z", "event": "voice", "use": "story", "provider": "kokoro", "chars": 129}
+{"t": "2026-12-25T09:39:53Z", "event": "voice", "use": "story", "provider": "kokoro", "chars": 177}
+{"t": "2026-12-25T09:39:59Z", "event": "voice", "use": "story", "provider": "kokoro", "chars": 213}
+{"t": "2026-12-25T09:40:01Z", "event": "voice", "use": "story", "provider": "kokoro", "chars": 46}

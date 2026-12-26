@@ -1,0 +1,7 @@
+======== Running on https://0.0.0.0:8443 ========
+(Press CTRL+C to quit)
+{"t": "2026-12-25T09:43:34Z", "event": "heard", "audio_ms": 1720, "words": 4, "ms": 800, "heard": "Give Momo an apple."}
+{"t": "2026-12-25T09:43:46Z", "event": "act", "calls": ["pet_feed"], "ms": 12487}
+{"t": "2026-12-25T09:43:47Z", "event": "acted", "ok": [true]}
+{"t": "2026-12-25T09:43:47Z", "event": "answer", "mood": "happy", "replaced": null, "ms": 14, "say": "Yum yum! Momo loves apples."}
+{"t": "2026-12-25T09:43:48Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 27}

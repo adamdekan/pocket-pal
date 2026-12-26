@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.env*
+*.img
+*.pem
+*.key
+secrets/
+/app/build/
+/app/managed_components/
+/app/sdkconfig

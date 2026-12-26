@@ -1,0 +1,12 @@
+======== Running on https://0.0.0.0:8443 ========
+(Press CTRL+C to quit)
+{"t": "2026-12-25T09:33:40Z", "event": "heard", "audio_ms": 2020, "words": 6, "ms": 880, "heard": "Can you play the Twinkle song?"}
+{"t": "2026-12-25T09:33:57Z", "event": "act", "calls": ["music_play"], "ms": 18330}
+{"t": "2026-12-25T09:33:58Z", "event": "acted", "ok": [true]}
+{"t": "2026-12-25T09:34:06Z", "event": "answer", "mood": "happy", "replaced": null, "ms": 8276, "say": "The Twinkle song is playing now. You can sing along if you want!"}
+{"t": "2026-12-25T09:34:08Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 64}
+{"t": "2026-12-25T09:34:40Z", "event": "heard", "audio_ms": 2020, "words": 4, "ms": 672, "heard": "Stop the music, please."}
+{"t": "2026-12-25T09:34:47Z", "event": "act", "calls": ["music_pause"], "ms": 8140}
+{"t": "2026-12-25T09:34:48Z", "event": "acted", "ok": [true]}
+{"t": "2026-12-25T09:34:55Z", "event": "answer", "mood": "happy", "replaced": null, "ms": 6594, "say": "The music is quiet now. Would you like to listen to something else?"}
+{"t": "2026-12-25T09:34:57Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 67}

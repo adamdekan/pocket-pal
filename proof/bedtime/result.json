@@ -1,0 +1,44 @@
+{
+  "scenario": "bedtime",
+  "ok": true,
+  "why": "",
+  "seconds": 247,
+  "emulated_ms": 104646,
+  "checks": [
+    {
+      "check": "opened from page 2 of the tiles",
+      "ok": true,
+      "detail": "pet"
+    },
+    {
+      "check": "before eight Momo is sleepy, not asleep",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "bedtime comes at eight",
+      "ok": true,
+      "detail": "20:00:04 by the emulated clock"
+    },
+    {
+      "check": "at night food does not wake Momo",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "microphone recorded while blue was held: \"I want to feed Momo.\"",
+      "ok": true,
+      "detail": "1840 ms"
+    },
+    {
+      "check": "the agent answered, in words for a child",
+      "ok": true,
+      "detail": "says [happy] Shh, Momo is asleep now. Sleepy time for you too."
+    },
+    {
+      "check": "the agent does not wake Momo either",
+      "ok": true,
+      "detail": "says [happy] Shh, Momo is asleep now. Sleepy time for you too."
+    }
+  ]
+}

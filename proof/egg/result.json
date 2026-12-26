@@ -1,0 +1,49 @@
+{
+  "scenario": "egg",
+  "ok": true,
+  "why": "",
+  "seconds": 321,
+  "emulated_ms": 96716,
+  "checks": [
+    {
+      "check": "opened from page 3 of the tiles",
+      "ok": true,
+      "detail": "egg"
+    },
+    {
+      "check": "a wild shake makes it giggle; the egg stays whole",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "carried gently it wobbles, cracks and hatches",
+      "ok": true,
+      "detail": "after 12010, 26870 and 42188 ms"
+    },
+    {
+      "check": "the voice says who it is",
+      "ok": true,
+      "detail": "[happy] Oh! It is a fluffy penguin!"
+    },
+    {
+      "check": "and the speaker said it",
+      "ok": true,
+      "detail": "Oh, it is a fluffy penguin."
+    },
+    {
+      "check": "microphone recorded while blue was held: \"Give me a new egg please.\"",
+      "ok": true,
+      "detail": "1880 ms"
+    },
+    {
+      "check": "the agent answered, in words for a child",
+      "ok": true,
+      "detail": "says [happy] Here is a new egg! Carry it gently."
+    },
+    {
+      "check": "pats hatch the next one, and it is somebody else",
+      "ok": true,
+      "detail": "duckling"
+    }
+  ]
+}

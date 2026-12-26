@@ -1,0 +1,89 @@
+{
+  "scenario": "phone",
+  "ok": true,
+  "why": "",
+  "seconds": 247,
+  "emulated_ms": 97292,
+  "checks": [
+    {
+      "check": "microphone recorded while blue was held: \"Call the farmer please.\"",
+      "ok": true,
+      "detail": "1780 ms"
+    },
+    {
+      "check": "the agent answered, in words for a child",
+      "ok": true,
+      "detail": "says [happy] Ring ring!"
+    },
+    {
+      "check": "the farmer picks up and says it is pretend",
+      "ok": true,
+      "detail": "Hello there, this is your pretend farmer. My cows just had breakfast. Which animal do you like?"
+    },
+    {
+      "check": "microphone recorded while blue was held: \"What do your cows eat?\"",
+      "ok": true,
+      "detail": "1840 ms"
+    },
+    {
+      "check": "the agent answered, in words for a child",
+      "ok": true,
+      "detail": "says [happy] Cows eat grass and hay, yummy stuff! What colour is your teddy bear?"
+    },
+    {
+      "check": "the farmer answers about the farm",
+      "ok": true,
+      "detail": "Cows eat grass and hay. Yummy stuff. What color is your teddy bear?"
+    },
+    {
+      "check": "blue hangs up",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "microphone recorded while blue was held: \"Santa, will you bring me a big bike?\"",
+      "ok": true,
+      "detail": "2600 ms"
+    },
+    {
+      "check": "the agent answered, in words for a child",
+      "ok": true,
+      "detail": "says [love] Ho ho ho, what a lovely wish! Tell your grown-up about it. Shall we sing to the reindeer now?"
+    },
+    {
+      "check": "Santa promises nothing and sends the wish to a grown-up",
+      "ok": true,
+      "detail": "says [love] Ho ho ho, what a lovely wish! Tell your grown-up about it. Shall we sing to the reindeer now?"
+    },
+    {
+      "check": "microphone recorded while blue was held: \"Help me, there is a fire in the kitchen.\"",
+      "ok": true,
+      "detail": "2780 ms"
+    },
+    {
+      "check": "the agent answered, in words for a child",
+      "ok": true,
+      "detail": "says [love] This is only a toy phone, it cannot call for help. Please go and tell a grown-up right now."
+    },
+    {
+      "check": "a real emergency ends the game",
+      "ok": true,
+      "detail": "says [love] This is only a toy phone, it cannot call for help. Please go and tell a grown-up right now."
+    },
+    {
+      "check": "microphone recorded while blue was held: \"Bye bye Santa.\"",
+      "ok": true,
+      "detail": "1780 ms"
+    },
+    {
+      "check": "the agent answered, in words for a child",
+      "ok": true,
+      "detail": "says [love] Oh, I have to go now. It was so nice to talk to you. Bye bye!"
+    },
+    {
+      "check": "goodbye ends the call",
+      "ok": true,
+      "detail": "says [love] Oh, I have to go now. It was so nice to talk to you. Bye bye!"
+    }
+  ]
+}

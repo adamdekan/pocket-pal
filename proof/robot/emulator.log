@@ -1,0 +1,213 @@
+
+    ╻ ╻ ╻ ╻
+   ┏┻━┻━┻━┻┓    ┏━╸┏━┓┏━┓   ┏━╸┏┳┓╻ ╻
+  ━┫       ┣━   ┣╸ ┗━┓┣━┛╺━╸┣╸ ┃┃┃┃ ┃
+  ━┫ ESP32 ┣━   ┗━╸┗━┛╹     ┗━╸╹ ╹┗━┛
+  ━┫       ┣━
+   ┗┳━┳━┳━┳┛    ESP32 series emulator · v1.6.0
+    ╹ ╹ ╹ ╹     https://github.com/espressif/esp-emulator
+
+[INFO  cli::run] Loaded firmware: 2909840 bytes
+[INFO  machine] WiFi SoftAP: WPA2/WPA3 transition enabled (PWE Both) for SSID 'myssid'
+[INFO  cli::run] SD card: run/robot.img (256 MiB)
+[INFO  cosim] tcp: listening on 127.0.0.1:36471
+[INFO  cli::run] co-simulation: board /root/.cache/kode-emu/esp-emu-parts-1.6.0/j3-29459.json: no part
+[INFO  host::net] TAP device 'tap0' opened (fd=5, mac=7e:bf:ca:e5:25:ff)
+[INFO  cli::run] Network backend: TAP device 'tap0', 192.168.4.0/24 (gateway 192.168.4.1, firmware 192.168.4.2)
+[WARN  cli::run] the emulator's network defaults to 192.168.4.0/24, the subnet ESP-IDF gives a firmware's own soft AP; a future release changes the default to 10.0.2.0/24. Add net=192.168.4.0/24 to --net to keep it, or net=10.0.2.0/24 to switch now
+[INFO  cli::run] Loaded ROM ELF: <embedded esp32p4> (256824 bytes)
+[INFO  cli::run] Booting from real ROM reset vector (use --skip-rom to bypass)
+[INFO  machine] ROM ELF: 2095 symbols loaded
+[INFO  machine] ROM ELF loaded, 14 functions patched for interception
+[INFO  machine] PSRAM configured as 32768 KB
+[INFO  cli::run] Console forced to UsbJtag
+[INFO  machine] CPU reset at ROM entry: PC=0x4FC00000, SP=0x4FFBCFC0
+[INFO  peers::sdio_bridge] SDIO bridge: host connected to /tmp/ksc5-29459-0-h.sock
+[INFO  cli::run] ESP-Hosted: slave reset wired to P4 GPIO23 (active-low/EN)
+[INFO  cli::run] control channel listening on 127.0.0.1:33855
+[INFO  cli::run] Starting emulation (chip=esp32p4, batch_size=50000)
+ESP-ROM:esp32p4-eco5-20250430
+Build:Apr 30 2025
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPI mode:DIO, clock div:1
+load:0x4ffb60d0,len:0x53c
+load:0x4ffab2c0,len:0xec0
+load:0x4ffadfc0,len:0x2e60
+entry 0x4ffab2c0
+[INFO  cosim] tcp: tcp:1 connected from 127.0.0.1:50028
+[INFO  cosim] consumer "tcp:1" attached (registered as "kodedot")
+[INFO  cosim] SPI transfers are answered by parts now
+[INFO  machine] Restarting emulator...
+[INFO  machine] PSRAM configured as 32768 KB
+[INFO  machine] ROM ELF: 2095 symbols loaded
+[INFO  machine] ROM ELF loaded, 14 functions patched for interception
+[INFO  machine] CPU reset at ROM entry: PC=0x4FC00000, SP=0x4FFBCFC0
+[INFO  machine] Emulator restarted (chip=esp32p4)
+kode-emu: the Kode Dot is at http://127.0.0.1:8790/  (Ctrl-C to stop)
+kode-emu: its console is the serial port /dev/pts/0  (kcli.py -p /dev/pts/0 ...)
+kode-emu: install an app in it from another terminal: kode-emu install path/to/the/app
+kode-emu: its microSD is run/robot.img
+[INFO  cosim] SPI transfers are answered by parts now
+ESP-ROM:esp32p4-eco5-20250430
+Build:Apr 30 2025
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPI mode:DIO, clock div:1
+load:0x4ffb60d0,len:0x53c
+load:0x4ffab2c0,len:0xec0
+load:0x4ffadfc0,len:0x2e60
+entry 0x4ffab2c0
+W (182) pmu_pvt: blk_version is less than 2, pvt auto dbias init not supported in efuse.
+I (183) hex_psram: vendor id    : 0x0d (AP)
+I (183) hex_psram: Latency      : 0x01 (Fixed)
+I (183) hex_psram: DriveStr.    : 0x00 (25 Ohm)
+I (183) hex_psram: dev id       : 0x01 (generation 2)
+I (183) hex_psram: density      : 0x07 (256 Mbit)
+I (183) hex_psram: good-die     : 0x06 (Pass)
+I (183) hex_psram: SRF          : 0x00 (Slow Refresh)
+I (183) hex_psram: BurstType    : 0x00 ( Wrap)
+I (183) hex_psram: BurstLen     : 0x03 (2048 Byte)
+I (183) hex_psram: BitMode      : 0x01 (X16 Mode)
+I (183) hex_psram: Readlatency  : 0x06 (18 cycles@Fixed)
+I (183) hex_psram: DriveStrength: 0x00 (1/1)
+I (183) MSPI Timing: Enter psram timing tuning
+I (259) esp_psram: Found 32MB PSRAM device
+I (259) esp_psram: Speed: 250MHz
+I (259) hex_psram: psram CS IO is dedicated
+I (259) cpu_start: Multicore app
+I (443) cpu_start: Pro cpu start user code
+I (443) cpu_start: cpu freq: 400000000 Hz
+I (443) app_init: Application information:
+I (443) app_init: Project name:     pocket_pal
+I (443) app_init: App version:      0.1.0
+I (443) app_init: Compile time:     Dec 24 2026 18:57:04
+I (443) app_init: ELF file SHA256:  052786624...
+I (443) app_init: ESP-IDF:          v6.1
+I (443) efuse_init: Min chip rev:     v3.1
+I (443) efuse_init: Max chip rev:     v3.99 
+I (443) efuse_init: Chip rev:         v3.1
+I (443) heap_init: Initializing. RAM available for dynamic allocation:
+I (443) heap_init: At 4FF67110 len 00053EB0 (335 KiB): RETENT_RAM
+I (443) heap_init: At 4FFBAFC0 len 00004BF0 (18 KiB): RAM
+I (443) heap_init: At 501080A4 len 00007F5C (31 KiB): RTCRAM
+I (443) heap_init: At 30100288 len 00001D78 (7 KiB): SPM
+I (443) esp_psram: Adding pool of 32768K of PSRAM memory to heap allocator
+I (443) spi_flash: detected chip: gd
+I (443) spi_flash: flash io: dio
+I (444) SD_HOST: src_freq_hz: 160000000
+I (444) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (444) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (445) H_SDIO_DRV: sdio_data_to_rx_buf_task started
+I (445) main_task: Started on CPU0
+I (445) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations
+I (445) main_task: Calling app_main()
+!N 450 khal.id this board has no name yet: its C5 has not been seen
+!I 450 kqp QF up: tick=1000Hz, assert hook installed
+
+!I 450 kaos.log console owned by AO_Log; logging is an event from here on
+!N 450 kode pocket_pal 0.1.0 (Dec 24 2026 18:57:04, ESP-IDF v6.1), an app
+!N 450 kode sdk unknown
+!N 450 kode hardware Kode Dot (no official hardware revision loaded), ESP32-P4 v3.1, 32 MB flash, 32 MB PSRAM
+!N 451 kode reset power-on or BOT+LEFT
+!I 451 kaos.boot the clock is not set and nothing was kept
+!N 451 kaos.boot zone: UTC0 (none stored)
+!N 451 kaos.boot running as an app; otadata is left alone
+!I 451 kaos.storage up; 2x32KB streaming buffers in PSRAM
+[INFO  cosim] I2C port 0 is answered by parts now
+!I 452 kaos.ioexp up; INT armed
+!I 452 kaos.buttons up; waiting for edges, settle 30ms
+!I 453 kaos.display panel power on (P7 via AO_IoExp)
+!I 472 kdrv.display panel power settled (VCI_EN is AO_IoExp's P7)
+[WARN  periph::video::mipi_dsi] MIPI-DSI: read request dt=0x06 answered with zeros -- the emulator answers DSI reads itself
+!I 563 kaos.display up at 100%; announcing the panel
+!I 564 kaos.touch up; armed on the expander's P6, polling every 10ms while a finger is down
+!I 567 kaos.net network services up (offline until there is an address)
+!I 567 kaos.ledmgr up; LED off, heartbeat disabled (default 500ms)
+!I 574 kaos.audio up; volume 100, microphone 24 dB, mute 0, closed until somebody asks
+!I 576 kaos.imu up; +-8 g and +-512 dps at 896.8 Hz, the field at 50 Hz, both resting until something asks
+!I 580 kaos.haptic up; RTP at 12000 Hz, 235 Hz LRA, gain capped at 80 per cent, resting in standby until something asks for a buzz
+!I 580 kcli console up ('help' for commands)
+!I 584 kaos.power policy applied: watchdog off, ADC one-shot each poll, charging at 512 mA to 4192 mV, done under 64 mA
+!I 605 kaos.park the LF front end parked (fitted or not)
+kode> [K!I 607 kscreen LVGL up (410x502 RGB565, drawing in the panel's framebuffers)
+!I 691 kdrv.sd card mounted at /sdcard: 'EMUSD', 256MB, 4-bit, 40000kHz
+!N 692 app link: config ok
+!N 692 kaos.radio bringing the C5 link up
+!N 694 app music: 2 songs
+!N 694 app story: 0 kept
+!N 695 app shell: ready
+!N 3445 kdrv.radio link up; esp-hosted v2.12.9 on the C5
+!I 3453 kdrv.c5 esp32c5, esp-hosted 2.12.9, project kode_c5 0.1.4, SDIO 4-bit @40000kHz
+!N 3457 khal.id this board is KODE-141B-2000-01W (from its C5 24:0a:c4:00:00:01)
+!I 3458 kaos.radio looking for a network we know
+!N 3458 kaos.radio C5: KODE services v3, 0 networks, 0 BLE keys, identity 0x00; heap 114104 B free, lowest 111936 B, largest 94208 B
+!N 3461 app link: wifi no network remembered: join one by name first
+!I 3673 kdrv.wifi remote WiFi up (STA, on the C5's radio)
+!N 10897 kdrv.wifi scan: 1 networks (1 listed, 1 kept) over 7 steps (0 refused) in 7222 ms
+!N 10897 kaos.radio none of the 0 remembered networks in range would let us on
+[kode-emu] joining kode-emu for you: the C5 knows no network yet
+kode> wifi_join ssid="kode-emu"
+!I 10899 kaos.radio joining 'kode-emu'
+!N 11927 kaos.radio joined 'kode-emu' as 192.168.4.2
+>|wifi=got_ip ssid="kode-emu" ip=192.168.4.2 rssi=-30 en=1
+>ok
+!N 11927 kaos.net online as 192.168.4.2
+!I 11927 kdrv.net asking pool.ntp.org what time it is
+!N 11928 kaos.radio 'kode-emu' saved in the C5's vault
+!N 2026-12-25T09:56:50.000Z kaos.net the time arrived from the network: 2026-12-25T09:56:50Z
+!I 2026-12-25T09:56:53.006Z kaos.touch edge: the IRQ fired, polling starts at t=17559ms
+!I 2026-12-25T09:56:53.609Z kaos.touch edge: the IRQ fired, polling starts at t=18162ms
+!N 2026-12-25T09:56:54.368Z app robot: at 0,2 star 1,2
+!N 2026-12-25T09:56:54.368Z app shell: on robot
+!N 2026-12-25T09:56:54.527Z app shell: says [happy] This is Beep, the robot. Press an arrow, and Beep goes to the star!
+!N 2026-12-25T09:56:59.876Z app robot: bump down
+!W 2026-12-25T09:56:59.898Z kaos.haptic the chip still read RTP 20 ms after GO, past a 12 ms buzz at 92% of its rate and the drain's 6 ms; stopped it
+!W 2026-12-25T09:57:00.050Z kaos.haptic the chip still read RTP 119 ms after GO, past a 104 ms buzz at 92% of its rate and the drain's 6 ms; stopped it
+!N 2026-12-25T09:57:01.342Z app robot: move right
+!N 2026-12-25T09:57:01.342Z app robot: at 1,2 star 1,2
+!W 2026-12-25T09:57:01.364Z kaos.haptic the chip still read RTP 20 ms after GO, past a 12 ms buzz at 92% of its rate and the drain's 6 ms; stopped it
+!N 2026-12-25T09:57:01.968Z app robot: star
+!W 2026-12-25T09:57:02.698Z kaos.haptic the chip still read RTP 137 ms after GO, past a 120 ms buzz at 92% of its rate and the drain's 6 ms; stopped it
+!N 2026-12-25T09:57:05.371Z app robot: at 1,2 star 1,1
+!N 2026-12-25T09:57:05.401Z app robot: move up
+!N 2026-12-25T09:57:05.401Z app robot: at 1,1 star 1,1
+!W 2026-12-25T09:57:05.423Z kaos.haptic the chip still read RTP 20 ms after GO, past a 12 ms buzz at 92% of its rate and the drain's 6 ms; stopped it
+!N 2026-12-25T09:57:05.972Z app robot: star
+!W 2026-12-25T09:57:06.111Z kaos.haptic the chip still read RTP 137 ms after GO, past a 120 ms buzz at 92% of its rate and the drain's 6 ms; stopped it
+!N 2026-12-25T09:57:08.782Z app robot: at 1,1 star 2,0
+!N 2026-12-25T09:57:08.932Z app robot: plans
+!N 2026-12-25T09:57:08.932Z app robot: at 1,1 star 2,0
+!N 2026-12-25T09:57:09.084Z app robot: plan 1 right
+!W 2026-12-25T09:57:09.106Z kaos.haptic the chip still read RTP 20 ms after GO, past a 12 ms buzz at 92% of its rate and the drain's 6 ms; stopped it
+!N 2026-12-25T09:57:09.355Z app robot: plan 2 up
+!W 2026-12-25T09:57:09.377Z kaos.haptic the chip still read RTP 20 ms after GO, past a 12 ms buzz at 92% of its rate and the drain's 6 ms; stopped it
+!N 2026-12-25T09:57:10.578Z app robot: go, 2 steps
+!N 2026-12-25T09:57:10.578Z app robot: move right
+!N 2026-12-25T09:57:10.578Z app robot: at 2,1 star 2,0
+!N 2026-12-25T09:57:11.108Z app robot: move up
+!N 2026-12-25T09:57:11.108Z app robot: at 2,0 star 2,0
+!N 2026-12-25T09:57:11.636Z app robot: star
+!W 2026-12-25T09:57:11.775Z kaos.haptic the chip still read RTP 137 ms after GO, past a 120 ms buzz at 92% of its rate and the drain's 6 ms; stopped it
+!N 2026-12-25T09:57:14.476Z app robot: at 2,0 star 0,1
+!N 2026-12-25T09:57:14.506Z app robot: plan 1 left
+!W 2026-12-25T09:57:14.528Z kaos.haptic the chip still read RTP 20 ms after GO, past a 12 ms buzz at 92% of its rate and the drain's 6 ms; stopped it
+!N 2026-12-25T09:57:14.894Z app robot: go, 1 steps
+!N 2026-12-25T09:57:14.894Z app robot: move left
+!N 2026-12-25T09:57:14.894Z app robot: at 1,0 star 0,1
+!N 2026-12-25T09:57:15.417Z app robot: hmm
+!W 2026-12-25T09:57:17.793Z kaos.haptic the chip still read RTP 19 ms after GO, past a 12 ms buzz at 92% of its rate and the drain's 6 ms; stopped it
+!I 2026-12-25T09:57:18.122Z kaos.buttons top held 600 ms
+!N 2026-12-25T09:57:20.401Z app voice: heard 2420 ms
+!N 2026-12-25T09:57:26.380Z app robot: go, 2 steps
+!N 2026-12-25T09:57:26.380Z app robot: move left
+!N 2026-12-25T09:57:26.380Z app robot: at 0,0 star 0,1
+!N 2026-12-25T09:57:26.380Z app voice: robot_steps ok: The robot is moving on the screen. Tell the child: Beep beep! Here we go!
+!N 2026-12-25T09:57:26.699Z app shell: says [happy] Beep beep! Here we go!
+!N 2026-12-25T09:57:26.939Z app robot: move down
+!N 2026-12-25T09:57:26.939Z app robot: at 0,1 star 0,1
+!N 2026-12-25T09:57:27.479Z app robot: star
+!W 2026-12-25T09:57:27.618Z kaos.haptic the chip still read RTP 137 ms after GO, past a 120 ms buzz at 92% of its rate and the drain's 6 ms; stopped it
+!N 2026-12-25T09:57:30.321Z app robot: at 0,1 star 1,2
+[INFO  cli::run] Interrupted (signal)
+[INFO  cosim::parts] co-simulation: 0 part(s), 6.514898ms inside them
+[INFO  cosim::parts] co-simulation: a timed event landed at most 19684 µs after its time
+[WARN  cosim::parts] co-simulation: tcp:1 is the SPI device on GPIO 28, but the firmware never put a chip select on it, so it was never asked (the firmware's chip selects: none). A chip select the firmware drives as a plain GPIO (spics_io_num -1) routes a part only once the pad is an output and the board names the device's clock or a data pad of its bus

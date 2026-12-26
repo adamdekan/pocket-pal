@@ -1,0 +1,64 @@
+{
+  "scenario": "wand",
+  "ok": true,
+  "why": "",
+  "seconds": 120,
+  "emulated_ms": 48991,
+  "checks": [
+    {
+      "check": "opened from page 2 of the tiles",
+      "ok": true,
+      "detail": "wand"
+    },
+    {
+      "check": "lying still casts nothing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "a wave is felt as a wave, once",
+      "ok": true,
+      "detail": "['!N 2026-12-25T09:28:58.418Z app wand: wave']"
+    },
+    {
+      "check": "the wave has its sound and its light",
+      "ok": true,
+      "detail": "[255, 198, 0]"
+    },
+    {
+      "check": "a shake is felt as a shake, once",
+      "ok": true,
+      "detail": "['!N 2026-12-25T09:29:03.225Z app wand: shake']"
+    },
+    {
+      "check": "the shake has its sound and its light",
+      "ok": true,
+      "detail": "[32, 159, 255]"
+    },
+    {
+      "check": "a spin is felt as a spin, once",
+      "ok": true,
+      "detail": "['!N 2026-12-25T09:29:08.429Z app wand: spin']"
+    },
+    {
+      "check": "the spin has its sound and its light",
+      "ok": true,
+      "detail": "[255, 32, 191]"
+    },
+    {
+      "check": "microphone recorded while blue was held: \"Make it snow with the magic wand.\"",
+      "ok": true,
+      "detail": "2340 ms"
+    },
+    {
+      "check": "the agent answered, in words for a child",
+      "ok": true,
+      "detail": "says [happy] Abracadabra! Now you shake the wand!"
+    },
+    {
+      "check": "the agent casts the snow spell",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

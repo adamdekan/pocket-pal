@@ -1,0 +1,10 @@
+======== Running on https://0.0.0.0:8443 ========
+(Press CTRL+C to quit)
+{"t": "2026-12-25T09:11:31Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 69}
+{"t": "2026-12-25T09:14:39Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 27}
+{"t": "2026-12-25T09:15:01Z", "event": "heard", "audio_ms": 1880, "words": 6, "ms": 722, "heard": "Give me a new egg, please."}
+{"t": "2026-12-25T09:15:14Z", "event": "act", "calls": ["egg_new"], "ms": 14176}
+{"t": "2026-12-25T09:15:15Z", "event": "acted", "ok": [true]}
+{"t": "2026-12-25T09:15:15Z", "event": "answer", "mood": "happy", "replaced": null, "ms": 14, "say": "Here is a new egg! Carry it gently."}
+{"t": "2026-12-25T09:15:16Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 35}
+{"t": "2026-12-25T09:16:00Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 30}

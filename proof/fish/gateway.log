@@ -1,0 +1,15 @@
+======== Running on https://0.0.0.0:8443 ========
+(Press CTRL+C to quit)
+{"t": "2026-12-25T09:16:50Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 68}
+{"t": "2026-12-25T09:18:08Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 21}
+{"t": "2026-12-25T09:18:25Z", "event": "heard", "audio_ms": 1860, "words": 4, "ms": 435, "heard": "Let's go fishing again."}
+{"t": "2026-12-25T09:18:39Z", "event": "act", "calls": ["fish_cast"], "ms": 14493}
+{"t": "2026-12-25T09:18:39Z", "event": "acted", "ok": [true]}
+{"t": "2026-12-25T09:18:39Z", "event": "answer", "mood": "happy", "replaced": null, "ms": 14, "say": "Shh! Hold still, and wait for a tug."}
+{"t": "2026-12-25T09:18:41Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 36}
+{"t": "2026-12-25T09:19:12Z", "event": "heard", "audio_ms": 1400, "words": 3, "ms": 748, "heard": "Pull it up."}
+{"t": "2026-12-25T09:19:22Z", "event": "act", "calls": ["fish_pull"], "ms": 10980}
+{"t": "2026-12-25T09:19:22Z", "event": "acted", "ok": [true]}
+{"t": "2026-12-25T09:19:22Z", "event": "answer", "mood": "happy", "replaced": null, "ms": 15, "say": "Ooh, a starfish from the bottom of the sea!"}
+{"t": "2026-12-25T09:19:24Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 43}
+{"t": "2026-12-25T09:19:40Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 43}

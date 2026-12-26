@@ -1,0 +1,79 @@
+{
+  "scenario": "cake",
+  "ok": true,
+  "why": "",
+  "seconds": 253,
+  "emulated_ms": 85790,
+  "checks": [
+    {
+      "check": "opened from page 4 of the tiles",
+      "ok": true,
+      "detail": "cake"
+    },
+    {
+      "check": "held as it was, nothing pours",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "half a pour is not all of it",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "tipped again, it is full",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "it sounds like pouring, then the voice says what is next",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "stirring round mixes it",
+      "ok": true,
+      "detail": "3400 ms"
+    },
+    {
+      "check": "shaken, baked, ding: a cake",
+      "ok": true,
+      "detail": "[happy] Ding! It is a cake! Yum yum!"
+    },
+    {
+      "check": "and the speaker said it",
+      "ok": true,
+      "detail": "into the oven it goes. Ding it is a cake. Yee some yum."
+    },
+    {
+      "check": "microphone recorded while blue was held: \"Let's bake a cake.\"",
+      "ok": true,
+      "detail": "1620 ms"
+    },
+    {
+      "check": "the agent answered, in words for a child",
+      "ok": true,
+      "detail": "says [happy] Let us bake a cake! Tip me to pour the milk!"
+    },
+    {
+      "check": "microphone recorded while blue was held: \"Pour the milk.\"",
+      "ok": true,
+      "detail": "1580 ms"
+    },
+    {
+      "check": "the agent answered, in words for a child",
+      "ok": true,
+      "detail": "says [happy] Now stir, round and round!"
+    },
+    {
+      "check": "the child can say a step",
+      "ok": true,
+      "detail": "says [happy] Now stir, round and round!"
+    },
+    {
+      "check": "and the pad alone gets there too",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

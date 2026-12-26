@@ -1,0 +1,54 @@
+{
+  "scenario": "pet",
+  "ok": true,
+  "why": "",
+  "seconds": 216,
+  "emulated_ms": 81210,
+  "checks": [
+    {
+      "check": "opened from page 2 of the tiles",
+      "ok": true,
+      "detail": "pet"
+    },
+    {
+      "check": "Momo is hungry four hours after its last meal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "microphone recorded while blue was held: \"Give Momo an apple.\"",
+      "ok": true,
+      "detail": "1720 ms"
+    },
+    {
+      "check": "the agent answered, in words for a child",
+      "ok": true,
+      "detail": "says [happy] Yum yum! Momo loves apples."
+    },
+    {
+      "check": "the agent fed Momo",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "the pad feeds too, with a sound",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "wash, cuddle and nap work by hand",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "by day it is a nap: Momo wakes up",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "cared for, Momo is happy",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

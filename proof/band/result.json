@@ -1,0 +1,69 @@
+{
+  "scenario": "band",
+  "ok": true,
+  "why": "",
+  "seconds": 262,
+  "emulated_ms": 83068,
+  "checks": [
+    {
+      "check": "opened from page 4 of the tiles",
+      "ok": true,
+      "detail": "band"
+    },
+    {
+      "check": "four buttons, four instruments: bell C, a low drum, a hissing shaker, trumpet E",
+      "ok": true,
+      "detail": "{'bell': 523, 'drum': 68, 'shaker': 4316, 'trumpet': 330}"
+    },
+    {
+      "check": "every press sounds, and the bell plays Twinkle Twinkle",
+      "ok": true,
+      "detail": "['bell 72', 'bell 72', 'drum 60', 'bell 79', 'bell 79', 'shaker 60', 'bell 81', 'bell 81', 'bell 79', 'trumpet 64']"
+    },
+    {
+      "check": "blue plays the same tune back: the same rhythm",
+      "ok": true,
+      "detail": "likeness 0.86"
+    },
+    {
+      "check": "microphone recorded while blue was held: \"Play my tune back.\"",
+      "ok": true,
+      "detail": "1580 ms"
+    },
+    {
+      "check": "the agent answered, in words for a child",
+      "ok": true,
+      "detail": "says [happy] Here is your tune!"
+    },
+    {
+      "check": "the child can ask for it",
+      "ok": true,
+      "detail": "says [happy] Here is your tune!"
+    },
+    {
+      "check": "a press while it plays starts a new tune",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "a finger on the trumpet plays it",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "microphone recorded while blue was held: \"Play the drum.\"",
+      "ok": true,
+      "detail": "1620 ms"
+    },
+    {
+      "check": "the agent answered, in words for a child",
+      "ok": true,
+      "detail": "says [happy] Here comes the drum!"
+    },
+    {
+      "check": "the child can ask for an instrument",
+      "ok": true,
+      "detail": "says [happy] Here comes the drum!"
+    }
+  ]
+}

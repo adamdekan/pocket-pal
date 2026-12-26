@@ -1,0 +1,7 @@
+======== Running on https://0.0.0.0:8443 ========
+(Press CTRL+C to quit)
+{"t": "2026-12-25T09:29:59Z", "event": "heard", "audio_ms": 2340, "words": 7, "ms": 1040, "heard": "Make it snow with the magic wand."}
+{"t": "2026-12-25T09:30:12Z", "event": "act", "calls": ["wand_cast"], "ms": 13717}
+{"t": "2026-12-25T09:30:12Z", "event": "acted", "ok": [true]}
+{"t": "2026-12-25T09:30:12Z", "event": "answer", "mood": "happy", "replaced": null, "ms": 15, "say": "Abracadabra! Now you shake the wand!"}
+{"t": "2026-12-25T09:30:13Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 36}

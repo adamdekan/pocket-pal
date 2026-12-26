@@ -1,0 +1,44 @@
+{
+  "scenario": "story",
+  "ok": true,
+  "why": "",
+  "seconds": 335,
+  "emulated_ms": 137631,
+  "checks": [
+    {
+      "check": "microphone recorded while blue was held: \"Tell me a story about a little fox.\"",
+      "ok": true,
+      "detail": "2360 ms"
+    },
+    {
+      "check": "the agent answered, in words for a child",
+      "ok": true,
+      "detail": "says [happy] Get cosy! Your story starts in a moment."
+    },
+    {
+      "check": "the screen stays on until the story starts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "the screen goes dark while the story plays",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "a whole story was read aloud",
+      "ok": true,
+      "detail": "202 words: Once upon a time, there was a little fox named Fluffy. Fluffy had a very small problem. Every night, Fluffy used to hide under his toy tree. But the big mean do..."
+    },
+    {
+      "check": "it is about what was asked",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "heard again from the card, without the gateway",
+      "ok": true,
+      "detail": "Once upon a time, there was a little fox named Fluffy. Fluffy had a very small problem. Every night, Fluffy"
+    }
+  ]
+}

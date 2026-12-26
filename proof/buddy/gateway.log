@@ -1,0 +1,11 @@
+======== Running on https://0.0.0.0:8443 ========
+(Press CTRL+C to quit)
+{"t": "2026-12-25T09:31:05Z", "event": "heard", "audio_ms": 1560, "words": 4, "ms": 728, "heard": "Why do cats purr?"}
+{"t": "2026-12-25T09:31:28Z", "event": "answer", "mood": "happy", "replaced": null, "ms": 23211, "say": "Cats purr because their tummies make a sound, like when you rub your hands together. It's a happy sound they make."}
+{"t": "2026-12-25T09:31:32Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 114}
+{"t": "2026-12-25T09:32:03Z", "event": "heard", "audio_ms": 2100, "words": 6, "ms": 688, "heard": "What sound does a cow make?"}
+{"t": "2026-12-25T09:32:15Z", "event": "answer", "mood": "happy", "replaced": null, "ms": 12907, "say": "A cow makes a sound that goes moo."}
+{"t": "2026-12-25T09:32:16Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 34}
+{"t": "2026-12-25T09:32:36Z", "event": "heard", "audio_ms": 2420, "words": 6, "ms": 617, "heard": "Help me, my finger is bleeding."}
+{"t": "2026-12-25T09:32:36Z", "event": "help"}
+{"t": "2026-12-25T09:32:38Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 79}

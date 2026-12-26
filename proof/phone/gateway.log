@@ -1,0 +1,22 @@
+======== Running on https://0.0.0.0:8443 ========
+(Press CTRL+C to quit)
+{"t": "2026-12-25T09:52:58Z", "event": "heard", "audio_ms": 1780, "words": 4, "ms": 749, "heard": "Call the farmer please."}
+{"t": "2026-12-25T09:53:12Z", "event": "act", "calls": ["phone_call"], "ms": 14943}
+{"t": "2026-12-25T09:53:13Z", "event": "acted", "ok": [true]}
+{"t": "2026-12-25T09:53:13Z", "event": "answer", "mood": "happy", "replaced": null, "ms": 16, "say": "Ring ring!"}
+{"t": "2026-12-25T09:53:14Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 10}
+{"t": "2026-12-25T09:53:27Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 95}
+{"t": "2026-12-25T09:53:57Z", "event": "heard", "audio_ms": 1840, "words": 5, "ms": 688, "heard": "What do your cows eat?"}
+{"t": "2026-12-25T09:54:06Z", "event": "answer", "who": "farmer", "mood": "happy", "replaced": null, "ms": 10147, "say": "Cows eat grass and hay, yummy stuff! What colour is your teddy bear?"}
+{"t": "2026-12-25T09:54:09Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 68}
+{"t": "2026-12-25T09:54:36Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 89}
+{"t": "2026-12-25T09:55:07Z", "event": "heard", "audio_ms": 2600, "words": 8, "ms": 974, "heard": "Santa, will you bring me a big bike?"}
+{"t": "2026-12-25T09:55:07Z", "event": "wish"}
+{"t": "2026-12-25T09:55:10Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 93}
+{"t": "2026-12-25T09:55:40Z", "event": "heard", "audio_ms": 2780, "words": 9, "ms": 808, "heard": "Help me, there is a fire in the kitchen."}
+{"t": "2026-12-25T09:55:40Z", "event": "help"}
+{"t": "2026-12-25T09:55:43Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 91}
+{"t": "2026-12-25T09:56:06Z", "event": "heard", "audio_ms": 1780, "words": 3, "ms": 701, "heard": "Bye bye Santa"}
+{"t": "2026-12-25T09:56:06Z", "event": "call_over", "who": "santa"}
+{"t": "2026-12-25T09:56:06Z", "event": "acted", "ok": [true]}
+{"t": "2026-12-25T09:56:08Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 61}

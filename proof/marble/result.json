@@ -1,0 +1,84 @@
+{
+  "scenario": "marble",
+  "ok": true,
+  "why": "",
+  "seconds": 369,
+  "emulated_ms": 120606,
+  "checks": [
+    {
+      "check": "opened from page 4 of the tiles",
+      "ok": true,
+      "detail": "marble"
+    },
+    {
+      "check": "held as it was, the ball lies still",
+      "ok": true,
+      "detail": "(80.04684317718942, 130.08350305498982) to (80.04684317718942, 130.08350305498982)"
+    },
+    {
+      "check": "the right side down: it rolls right",
+      "ok": true,
+      "detail": "(80.04684317718942, 130.08350305498982) to (115.86448922863099, 130.32036136205699)"
+    },
+    {
+      "check": "the left side down: it rolls left, and stops at the edge",
+      "ok": true,
+      "detail": "to (49.69349195241428, 130.41987403778867)"
+    },
+    {
+      "check": "the bottom down: it rolls down",
+      "ok": true,
+      "detail": "to (59.220408163265304, 153.2625850340136)"
+    },
+    {
+      "check": "tipped towards home, it gets there",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "with a sound",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "tipped at random, table 1 ends at home too",
+      "ok": true,
+      "detail": "4416 ms"
+    },
+    {
+      "check": "tipped at random, table 2 ends at home too",
+      "ok": true,
+      "detail": "13808 ms"
+    },
+    {
+      "check": "tipped at random, table 3 ends at home too",
+      "ok": true,
+      "detail": "18882 ms"
+    },
+    {
+      "check": "tipped at random, table 4 ends at home too",
+      "ok": true,
+      "detail": "20571 ms"
+    },
+    {
+      "check": "microphone recorded while blue was held: \"Roll the ball to the left.\"",
+      "ok": true,
+      "detail": "1920 ms"
+    },
+    {
+      "check": "the agent answered, in words for a child",
+      "ok": true,
+      "detail": "says [happy] Rolling left!"
+    },
+    {
+      "check": "the child can say it",
+      "ok": true,
+      "detail": "says [happy] Rolling left!"
+    },
+    {
+      "check": "and a finger alone brings it home",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

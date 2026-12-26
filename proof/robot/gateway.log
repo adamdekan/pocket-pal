@@ -1,0 +1,8 @@
+======== Running on https://0.0.0.0:8443 ========
+(Press CTRL+C to quit)
+{"t": "2026-12-25T09:57:01Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 67}
+{"t": "2026-12-25T09:58:18Z", "event": "heard", "audio_ms": 2420, "words": 6, "ms": 849, "heard": "Robot go left and then down."}
+{"t": "2026-12-25T09:58:34Z", "event": "act", "calls": ["robot_steps"], "ms": 17749}
+{"t": "2026-12-25T09:58:35Z", "event": "acted", "ok": [true]}
+{"t": "2026-12-25T09:58:35Z", "event": "answer", "mood": "happy", "replaced": null, "ms": 14, "say": "Beep beep! Here we go!"}
+{"t": "2026-12-25T09:58:36Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 22}

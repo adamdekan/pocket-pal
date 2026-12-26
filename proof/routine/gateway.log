@@ -1,0 +1,14 @@
+======== Running on https://0.0.0.0:8443 ========
+(Press CTRL+C to quit)
+{"t": "2026-12-25T09:36:03Z", "event": "heard", "audio_ms": 2980, "words": 7, "ms": 1105, "heard": "It is bedtime. Start my bedtime routine."}
+{"t": "2026-12-25T09:36:15Z", "event": "act", "calls": ["routine_start"], "ms": 13483}
+{"t": "2026-12-25T09:36:16Z", "event": "acted", "ok": [true]}
+{"t": "2026-12-25T09:36:16Z", "event": "answer", "mood": "happy", "replaced": null, "ms": 14, "say": "Time to brush your teeth! Up and down, round and round."}
+{"t": "2026-12-25T09:36:19Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 55}
+{"t": "2026-12-25T09:36:38Z", "event": "heard", "audio_ms": 2420, "words": 6, "ms": 679, "heard": "I am finished brushing my teeth."}
+{"t": "2026-12-25T09:36:45Z", "event": "act", "calls": ["routine_next"], "ms": 7018}
+{"t": "2026-12-25T09:36:46Z", "event": "acted", "ok": [true]}
+{"t": "2026-12-25T09:36:46Z", "event": "answer", "mood": "happy", "replaced": null, "ms": 14, "say": "Now put on your cosy pyjamas."}
+{"t": "2026-12-25T09:36:47Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 29}
+{"t": "2026-12-25T09:36:59Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 28}
+{"t": "2026-12-25T09:37:09Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 25}

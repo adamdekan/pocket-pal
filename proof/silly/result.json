@@ -1,0 +1,59 @@
+{
+  "scenario": "silly",
+  "ok": true,
+  "why": "",
+  "seconds": 108,
+  "emulated_ms": 46357,
+  "checks": [
+    {
+      "check": "opened from page 2 of the tiles",
+      "ok": true,
+      "detail": "silly"
+    },
+    {
+      "check": "the microphone recorded while a finger was on the glass",
+      "ok": true,
+      "detail": "2200 ms"
+    },
+    {
+      "check": "the mouse speaks higher",
+      "ok": true,
+      "detail": "202 Hz in, 353 Hz out"
+    },
+    {
+      "check": "the robot buzzes",
+      "ok": true,
+      "detail": "its 90 Hz buzz is in the loudness of the sound"
+    },
+    {
+      "check": "the giant speaks lower",
+      "ok": true,
+      "detail": "202 Hz in, 127 Hz out"
+    },
+    {
+      "check": "nothing went to the gateway",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "leaving the app wipes the recording",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "microphone recorded while blue was held: \"I want to talk like a robot.\"",
+      "ok": true,
+      "detail": "2360 ms"
+    },
+    {
+      "check": "the agent answered, in words for a child",
+      "ok": true,
+      "detail": "says [happy] Hold the screen, talk, then let go."
+    },
+    {
+      "check": "the agent picks a voice too",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

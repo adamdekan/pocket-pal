@@ -1,0 +1,54 @@
+{
+  "scenario": "order",
+  "ok": true,
+  "why": "",
+  "seconds": 176,
+  "emulated_ms": 62176,
+  "checks": [
+    {
+      "check": "opened from page 3 of the tiles",
+      "ok": true,
+      "detail": "order"
+    },
+    {
+      "check": "it starts with two pictures, not in order",
+      "ok": true,
+      "detail": "['chick', 'egg']"
+    },
+    {
+      "check": "the chick is not first: it hops back, and nobody says wrong",
+      "ok": true,
+      "detail": "[happy] Hmm, something comes before that. What comes first?"
+    },
+    {
+      "check": "the row is played back and told",
+      "ok": true,
+      "detail": "First there is an egg, then peep-peep a check."
+    },
+    {
+      "check": "after three pairs come three pictures",
+      "ok": true,
+      "detail": "['outside', 'sock', 'shoe']"
+    },
+    {
+      "check": "microphone recorded while blue was held: \"The sock goes first.\"",
+      "ok": true,
+      "detail": "1760 ms"
+    },
+    {
+      "check": "the agent answered, in words for a child",
+      "ok": true,
+      "detail": "says [happy] What comes next?"
+    },
+    {
+      "check": "the child can say it: the agent puts the sock up",
+      "ok": true,
+      "detail": "says [happy] What comes next?"
+    },
+    {
+      "check": "and does not go on by itself",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

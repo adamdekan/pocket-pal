@@ -1,0 +1,7 @@
+======== Running on https://0.0.0.0:8443 ========
+(Press CTRL+C to quit)
+{"t": "2026-12-25T09:10:12Z", "event": "heard", "audio_ms": 2320, "words": 5, "ms": 1470, "heard": "Please open the bedtime routine."}
+{"t": "2026-12-25T09:10:30Z", "event": "act", "calls": ["routine_start"], "ms": 20311}
+{"t": "2026-12-25T09:10:32Z", "event": "acted", "ok": [true]}
+{"t": "2026-12-25T09:10:32Z", "event": "answer", "mood": "happy", "replaced": null, "ms": 16, "say": "Time to brush your teeth! Up and down, round and round."}
+{"t": "2026-12-25T09:10:34Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 55}

@@ -1,0 +1,49 @@
+{
+  "scenario": "launcher",
+  "ok": true,
+  "why": "",
+  "seconds": 79,
+  "emulated_ms": 30756,
+  "checks": [
+    {
+      "check": "a short blue tap opens the selected tile",
+      "ok": true,
+      "detail": "music"
+    },
+    {
+      "check": "red goes back to the tiles",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "microphone recorded while blue was held: \"Please open the bedtime routine.\"",
+      "ok": true,
+      "detail": "2320 ms"
+    },
+    {
+      "check": "the agent answered, in words for a child",
+      "ok": true,
+      "detail": "says [happy] Time to brush your teeth! Up and down, round and round."
+    },
+    {
+      "check": "the agent opened a mini app by voice",
+      "ok": true,
+      "detail": "routine"
+    },
+    {
+      "check": "and did nothing that was not asked",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "the speaker said the answer",
+      "ok": true,
+      "detail": "Time to brush your teeth up and down round and round."
+    },
+    {
+      "check": "the LED was red while the microphone was open",
+      "ok": true,
+      "detail": "says [happy] Time to brush your teeth! U"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+======== Running on https://0.0.0.0:8443 ========
+(Press CTRL+C to quit)
+{"t": "2026-12-25T10:00:38Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 17}
+{"t": "2026-12-25T10:00:51Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 51}
+{"t": "2026-12-25T10:01:08Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 16}
+{"t": "2026-12-25T10:01:24Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 48}
+{"t": "2026-12-25T10:01:38Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 17}
+{"t": "2026-12-25T10:01:44Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 16}
+{"t": "2026-12-25T10:01:52Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 30}
+{"t": "2026-12-25T10:01:53Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 17}
+{"t": "2026-12-25T10:01:58Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 16}
+{"t": "2026-12-25T10:02:06Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 39}
+{"t": "2026-12-25T10:02:07Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 17}
+{"t": "2026-12-25T10:02:24Z", "event": "heard", "audio_ms": 1760, "words": 4, "ms": 839, "heard": "The sock goes first."}
+{"t": "2026-12-25T10:02:43Z", "event": "act", "calls": ["order_pick"], "ms": 19116}
+{"t": "2026-12-25T10:02:43Z", "event": "acted", "ok": [true]}
+{"t": "2026-12-25T10:02:43Z", "event": "answer", "mood": "happy", "replaced": null, "ms": 15, "say": "What comes next?"}
+{"t": "2026-12-25T10:02:44Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 16}
+{"t": "2026-12-25T10:02:51Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 16}

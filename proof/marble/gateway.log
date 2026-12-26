@@ -1,0 +1,8 @@
+======== Running on https://0.0.0.0:8443 ========
+(Press CTRL+C to quit)
+{"t": "2026-12-25T09:03:52Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 53}
+{"t": "2026-12-25T09:08:35Z", "event": "heard", "audio_ms": 1920, "words": 6, "ms": 1329, "heard": "Roll the ball to the left."}
+{"t": "2026-12-25T09:08:56Z", "event": "act", "calls": ["marble_roll"], "ms": 22114}
+{"t": "2026-12-25T09:08:57Z", "event": "acted", "ok": [true]}
+{"t": "2026-12-25T09:08:57Z", "event": "answer", "mood": "happy", "replaced": null, "ms": 14, "say": "Rolling left!"}
+{"t": "2026-12-25T09:08:58Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 13}

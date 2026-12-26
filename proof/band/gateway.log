@@ -1,0 +1,13 @@
+======== Running on https://0.0.0.0:8443 ========
+(Press CTRL+C to quit)
+{"t": "2026-12-25T09:24:41Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 57}
+{"t": "2026-12-25T09:26:52Z", "event": "heard", "audio_ms": 1580, "words": 4, "ms": 770, "heard": "Play my tune back."}
+{"t": "2026-12-25T09:27:15Z", "event": "act", "calls": ["band_again"], "ms": 24156}
+{"t": "2026-12-25T09:27:16Z", "event": "acted", "ok": [true]}
+{"t": "2026-12-25T09:27:16Z", "event": "answer", "mood": "happy", "replaced": null, "ms": 13, "say": "Here is your tune!"}
+{"t": "2026-12-25T09:27:17Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 18}
+{"t": "2026-12-25T09:27:49Z", "event": "heard", "audio_ms": 1620, "words": 3, "ms": 1033, "heard": "Play the drum."}
+{"t": "2026-12-25T09:28:07Z", "event": "act", "calls": ["band_play"], "ms": 19273}
+{"t": "2026-12-25T09:28:08Z", "event": "acted", "ok": [true]}
+{"t": "2026-12-25T09:28:08Z", "event": "answer", "mood": "happy", "replaced": null, "ms": 17, "say": "Here comes the drum!"}
+{"t": "2026-12-25T09:28:09Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 20}

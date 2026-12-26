@@ -1,0 +1,44 @@
+{
+  "scenario": "routine",
+  "ok": true,
+  "why": "",
+  "seconds": 115,
+  "emulated_ms": 45285,
+  "checks": [
+    {
+      "check": "microphone recorded while blue was held: \"It is bedtime. Start my bedtime routine.\"",
+      "ok": true,
+      "detail": "2980 ms"
+    },
+    {
+      "check": "the agent answered, in words for a child",
+      "ok": true,
+      "detail": "says [happy] Time to brush your teeth! Up and down, round and round."
+    },
+    {
+      "check": "microphone recorded while blue was held: \"I am finished brushing my teeth.\"",
+      "ok": true,
+      "detail": "2420 ms"
+    },
+    {
+      "check": "the agent answered, in words for a child",
+      "ok": true,
+      "detail": "says [happy] Now put on your cosy pyjamas."
+    },
+    {
+      "check": "the agent moved to the next step",
+      "ok": true,
+      "detail": "pyjamas"
+    },
+    {
+      "check": "the button moves on too, and the step is read aloud",
+      "ok": true,
+      "detail": "Hop into bed and snuggle up."
+    },
+    {
+      "check": "the stars come at the end",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# This app's own settings. Everything about the board arrives from kbsp's
+# sdkconfig.board, which CMakeLists.txt fetches and reads first.
+
+CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="managed_components/kodediy__kbsp/partitions.csv"
+
+# The role AO_Boot plays: an app never writes otadata, so a reset returns to kodeOS.
+CONFIG_KODEOS_BOOT_ROLE_APP=y
+
+# The console over the USB-C cable: `wifi_join` and the app's log.
+CONFIG_KODEOS_CONSOLE=y
+
+# The gateway is reached over Wi-Fi.
+CONFIG_KODEOS_RADIO=y
+CONFIG_KODEOS_WIFI=y
+CONFIG_KODEOS_NET=y
+
+# Fast enough to draw 25 frames a second without help from the GPU.
+CONFIG_COMPILER_OPTIMIZATION_PERF=y

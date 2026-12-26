@@ -1,0 +1,49 @@
+{
+  "scenario": "music",
+  "ok": true,
+  "why": "",
+  "seconds": 141,
+  "emulated_ms": 58719,
+  "checks": [
+    {
+      "check": "microphone recorded while blue was held: \"Can you play the twinkle song?\"",
+      "ok": true,
+      "detail": "2020 ms"
+    },
+    {
+      "check": "the agent answered, in words for a child",
+      "ok": true,
+      "detail": "says [happy] The Twinkle song is playing now. You can sing along if you want!"
+    },
+    {
+      "check": "the agent picked the right song from the card",
+      "ok": true,
+      "detail": "twinkle_little_tune.mp3"
+    },
+    {
+      "check": "the speaker plays the tune's own notes (C5, G5, A5)",
+      "ok": true,
+      "detail": "4.0 s of sound"
+    },
+    {
+      "check": "microphone recorded while blue was held: \"Stop the music please.\"",
+      "ok": true,
+      "detail": "2020 ms"
+    },
+    {
+      "check": "the agent answered, in words for a child",
+      "ok": true,
+      "detail": "says [happy] The music is quiet now. Would you like to listen to something else?"
+    },
+    {
+      "check": "paused by voice: the speaker is silent",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "the pad skips to the next song",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+======== Running on https://0.0.0.0:8443 ========
+(Press CTRL+C to quit)
+{"t": "2026-12-25T09:20:27Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 24}
+{"t": "2026-12-25T09:20:57Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 26}
+{"t": "2026-12-25T09:21:20Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 38}
+{"t": "2026-12-25T09:21:35Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 22}
+{"t": "2026-12-25T09:21:58Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 28}
+{"t": "2026-12-25T09:22:18Z", "event": "heard", "audio_ms": 1620, "words": 3, "ms": 947, "heard": "Let's bake cake."}
+{"t": "2026-12-25T09:22:34Z", "event": "act", "calls": ["cake_bake"], "ms": 17137}
+{"t": "2026-12-25T09:22:35Z", "event": "acted", "ok": [true]}
+{"t": "2026-12-25T09:22:35Z", "event": "answer", "mood": "happy", "replaced": null, "ms": 14, "say": "Let us bake a cake! Tip me to pour the milk!"}
+{"t": "2026-12-25T09:22:37Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 44}
+{"t": "2026-12-25T09:22:59Z", "event": "heard", "audio_ms": 1580, "words": 3, "ms": 645, "heard": "Pour the milk."}
+{"t": "2026-12-25T09:23:13Z", "event": "act", "calls": ["cake_do"], "ms": 14520}
+{"t": "2026-12-25T09:23:13Z", "event": "acted", "ok": [true]}
+{"t": "2026-12-25T09:23:13Z", "event": "answer", "mood": "happy", "replaced": null, "ms": 14, "say": "Now stir, round and round!"}
+{"t": "2026-12-25T09:23:15Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 26}
+{"t": "2026-12-25T09:23:29Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 38}
+{"t": "2026-12-25T09:23:39Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 22}
+{"t": "2026-12-25T09:23:53Z", "event": "voice", "use": "replies", "provider": "kokoro", "chars": 28}

@@ -1,0 +1,64 @@
+{
+  "scenario": "robot",
+  "ok": true,
+  "why": "",
+  "seconds": 219,
+  "emulated_ms": 82804,
+  "checks": [
+    {
+      "check": "opened from page 3 of the tiles",
+      "ok": true,
+      "detail": "robot"
+    },
+    {
+      "check": "at an edge the robot bounces and stays",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "single presses bring the robot to two stars",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "a planned star is two or three steps away",
+      "ok": true,
+      "detail": "['right', 'up']"
+    },
+    {
+      "check": "the steps wait in a row, and the robot waits too",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "go runs the plan in order, to the star",
+      "ok": true,
+      "detail": "['right', 'up']"
+    },
+    {
+      "check": "a plan that ends too soon gets a shrug, and the robot stays there",
+      "ok": true,
+      "detail": "['left', 'down']"
+    },
+    {
+      "check": "microphone recorded while blue was held: \"Robot, go left and then down.\"",
+      "ok": true,
+      "detail": "2420 ms"
+    },
+    {
+      "check": "the agent answered, in words for a child",
+      "ok": true,
+      "detail": "says [happy] Beep beep! Here we go!"
+    },
+    {
+      "check": "the agent moves the robot just as the child said",
+      "ok": true,
+      "detail": "['left', 'down'] says [happy] Beep beep! Here we go!"
+    },
+    {
+      "check": "left alone it nods off, silently",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}
